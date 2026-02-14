@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="color-scheme" content="dark light">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Golden Whisk — Baked with Passion, Shared with Love</title>
+    <meta name="description"
+        content="Golden Whisk — premium artisan bakery crafting customizable cakes and pastries. Baked with passion, shared with love.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="28" y="32" width="4" height="22" rx="2" fill="url(#gold-grad)" />
+                    <path d="M30 32 C15 28, 10 18, 18 8 C22 3, 28 2, 30 6" stroke="url(#gold-grad)" stroke-width="2"
+                        fill="none" />
+                    <path d="M30 32 C20 26, 18 16, 24 8 C27 4, 30 4, 30 8" stroke="url(#gold-grad)" stroke-width="2"
+                        fill="none" />
+                    <path d="M30 32 C40 26, 42 16, 36 8 C33 4, 30 4, 30 8" stroke="url(#gold-grad)" stroke-width="2"
+                        fill="none" />
+                    <path d="M30 32 C45 28, 50 18, 42 8 C38 3, 32 2, 30 6" stroke="url(#gold-grad)" stroke-width="2"
+                        fill="none" />
+                    <path d="M30 32 C25 24, 24 14, 30 6" stroke="url(#gold-grad)" stroke-width="2" fill="none" />
+                    <path d="M30 32 C35 24, 36 14, 30 6" stroke="url(#gold-grad)" stroke-width="2" fill="none" />
+                    <circle cx="30" cy="5" r="2" fill="#D4A44A" />
+                    <defs>
+                        <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#D4A44A" />
+                            <stop offset="50%" stop-color="#F5D78E" />
+                            <stop offset="100%" stop-color="#C4963C" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-name">Golden Whisk</span>
+                    <span class="logo-tagline">Baked with Passion</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#customizer">Custom Cake</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════ HERO — Ken Burns style ═══════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active"
+                style="background-image:url('https://images.unsplash.com/photo-1486427944544-d2c246c4df9d?w=1920&h=1080&fit=crop')">
+            </div>
+            <div class="hero-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1920&h=1080&fit=crop')">
+            </div>
+            <div class="hero-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=1920&h=1080&fit=crop')">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+
+        <!-- Floating particles -->
+        <div class="hero-particles" id="heroParticles"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge reveal-up" data-delay="0">✦ Artisan Bakery ✦</div>
+            <h1 class="hero-title reveal-up" data-delay="200">
+                <span class="hero-title-gold">Golden</span> Whisk
+            </h1>
+            <p class="hero-subtitle reveal-up" data-delay="400">Baked with Passion, Shared with Love.</p>
+            <p class="hero-desc reveal-up" data-delay="600">Where every creation is a masterpiece — handcrafted cakes
+                and pastries that turn your sweetest moments into unforgettable memories.</p>
+            <div class="hero-buttons reveal-up" data-delay="800">
+                <a href="#menu" class="btn btn-primary ripple">Explore Menu</a>
+                <a href="#customizer" class="btn btn-outline ripple">Build Your Cake</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT ═══════════════════ -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <div class="about-img-wrapper">
+                        <img src="images/founder.jpg" alt="Gina Yabao — Founder of Golden Whisk">
+                        <div class="about-img-frame"></div>
+                    </div>
+                    <div class="about-img-accent-1"></div>
+                    <div class="about-img-accent-2"></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label reveal-up">Our Story</span>
+                    <h2 class="section-title reveal-up">Crafting Sweetness<br>Since Day One</h2>
+                    <div class="elegant-divider reveal-up">
+                        <span></span>
+                        <svg viewBox="0 0 24 24" width="18" height="18">
+                            <path d="M12 2L9 9H2l6 4.5L5.5 22 12 17l6.5 5L16 13.5 22 9h-7z" fill="currentColor" />
+                        </svg>
+                        <span></span>
+                    </div>
+                    <p class="about-text reveal-up">
+                        Golden Whisk was born from a deep love for baking and a passion for creating moments of joy
+                        through exquisite flavors. What started as a home kitchen dream has blossomed into an artisan
+                        bakery where every recipe tells a story.
+                    </p>
+                    <p class="about-text reveal-up">
+                        Our founder, <strong>Gina Yabao</strong>, brings years of dedication and artistry to every
+                        creation. With a keen eye for detail and an unwavering commitment to using only the finest
+                        ingredients, each cake and pastry is a labor of love — designed not just to taste extraordinary,
+                        but to make every celebration truly special.
+                    </p>
+                    <div class="about-signature reveal-up">
+                        <div class="signature-avatar">
+                            <img src="images/founder.jpg" alt="Gina Yabao">
+                        </div>
+                        <div>
+                            <strong>Gina Yabao</strong>
+                            <span>Founder & Head Baker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-row">
+                <div class="stat-card glass-card reveal-scale" data-delay="0">
+                    <span class="stat-number" data-target="9">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years of Passion</span>
+                </div>
+                <div class="stat-card glass-card reveal-scale" data-delay="150">
+                    <span class="stat-number" data-target="2500">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Cakes Created</span>
+                </div>
+                <div class="stat-card glass-card reveal-scale" data-delay="300">
+                    <span class="stat-number" data-target="1800">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-card glass-card reveal-scale" data-delay="450">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Unique Flavors</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ MENU ═══════════════════ -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <span class="section-label reveal-up center">What We Offer</span>
+            <h2 class="section-title reveal-up center">Signature Creations</h2>
+            <div class="elegant-divider center-div reveal-up"><span></span><svg viewBox="0 0 24 24" width="18"
+                    height="18">
+                    <path d="M12 2L9 9H2l6 4.5L5.5 22 12 17l6.5 5L16 13.5 22 9h-7z" fill="currentColor" />
+                </svg><span></span></div>
+            <p class="section-desc reveal-up center">Each piece is handcrafted with premium ingredients and artistic
+                precision.</p>
+
+            <div class="menu-grid">
+                <div class="menu-card glass-card reveal-up" data-delay="0">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=350&fit=crop"
+                            alt="Chocolate Dream Cake" loading="lazy">
+                        <div class="menu-card-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Chocolate Dream</h3>
+                        <p>Rich Belgian chocolate layers with ganache drip and gold leaf accents</p>
+                        <span class="menu-price">₱1,200</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-up" data-delay="100">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=350&fit=crop"
+                            alt="Strawberry Bliss" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Strawberry Bliss</h3>
+                        <p>Fresh strawberry shortcake with Chantilly cream and seasonal berries</p>
+                        <span class="menu-price">₱1,000</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-up" data-delay="200">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=400&h=350&fit=crop"
+                            alt="Red Velvet Royale" loading="lazy">
+                        <div class="menu-card-badge">Popular</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Red Velvet Royale</h3>
+                        <p>Classic red velvet with cream cheese frosting and white chocolate shavings</p>
+                        <span class="menu-price">₱1,100</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-up" data-delay="0">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&h=350&fit=crop"
+                            alt="Vanilla Elegance" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Vanilla Elegance</h3>
+                        <p>Madagascar vanilla bean cake with buttercream roses and edible pearls</p>
+                        <span class="menu-price">₱950</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-up" data-delay="100">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1551879400-111a9087cd86?w=400&h=350&fit=crop"
+                            alt="Caramel Macchiato" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Caramel Macchiato</h3>
+                        <p>Coffee-infused sponge with salted caramel drizzle and espresso cream</p>
+                        <span class="menu-price">₱1,150</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-up" data-delay="200">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1586788224331-947f68671cf1?w=400&h=350&fit=crop"
+                            alt="Ube Delight" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Ube Delight</h3>
+                        <p>Filipino purple yam cake with coconut cream and toasted macapuno</p>
+                        <span class="menu-price">₱1,050</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PRODUCTS CAROUSEL ═══════════════════ -->
+    <section class="section products" id="products">
+        <div class="container">
+            <span class="section-label reveal-up center">Gallery</span>
+            <h2 class="section-title reveal-up center">Our Finest Works</h2>
+            <div class="elegant-divider center-div reveal-up"><span></span><svg viewBox="0 0 24 24" width="18"
+                    height="18">
+                    <path d="M12 2L9 9H2l6 4.5L5.5 22 12 17l6.5 5L16 13.5 22 9h-7z" fill="currentColor" />
+                </svg><span></span></div>
+            <p class="section-desc reveal-up center">Swipe through our gallery of artisan creations</p>
+        </div>
+        <div class="carousel-wrapper reveal-up">
+            <div class="carousel" id="carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide"><img
+                            src="https://images.unsplash.com/photo-1535141192574-5d4897c12f40?w=500&h=400&fit=crop"
+                            alt="Wedding cake" loading="lazy">
+                        <div class="carousel-caption glass-card">
+                            <h4>Wedding Collection</h4>
+                            <p>Elegant multi-tier wedding cakes</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide"><img
+                            src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=500&h=400&fit=crop"
+                            alt="Birthday cake" loading="lazy">
+                        <div class="carousel-caption glass-card">
+                            <h4>Birthday Specials</h4>
+                            <p>Custom birthday celebrations</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide"><img
+                            src="https://images.unsplash.com/photo-1486427944544-d2c246c4df9d?w=500&h=400&fit=crop"
+                            alt="Pastries" loading="lazy">
+                        <div class="carousel-caption glass-card">
+                            <h4>Artisan Pastries</h4>
+                            <p>Fresh-baked daily selection</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide"><img
+                            src="https://images.unsplash.com/photo-1557979619-445218f326b9?w=500&h=400&fit=crop"
+                            alt="Cupcakes" loading="lazy">
+                        <div class="carousel-caption glass-card">
+                            <h4>Cupcake Towers</h4>
+                            <p>Perfect for any gathering</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide"><img
+                            src="https://images.unsplash.com/photo-1612809075925-230042583af3?w=500&h=400&fit=crop"
+                            alt="Drip cake" loading="lazy">
+                        <div class="carousel-caption glass-card">
+                            <h4>Drip Cakes</h4>
+                            <p>Trending artistic finishes</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide"><img
+                            src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=500&h=400&fit=crop"
+                            alt="Croissants" loading="lazy">
+                        <div class="carousel-caption glass-card">
+                            <h4>French Pastries</h4>
+                            <p>Buttery, flaky perfection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous"><svg width="24"
+                    height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg></button>
+            <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next"><svg width="24" height="24"
+                    viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg></button>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CAKE CUSTOMIZER ═══════════════════ -->
+    <section class="section customizer" id="customizer">
+        <div class="container">
+            <span class="section-label reveal-up center">Create Your Masterpiece</span>
+            <h2 class="section-title reveal-up center">Build Your Own Cake</h2>
+            <div class="elegant-divider center-div reveal-up"><span></span><svg viewBox="0 0 24 24" width="18"
+                    height="18">
+                    <path d="M12 2L9 9H2l6 4.5L5.5 22 12 17l6.5 5L16 13.5 22 9h-7z" fill="currentColor" />
+                </svg><span></span></div>
+            <p class="section-desc reveal-up center">Design your dream cake with our interactive customizer</p>
+
+            <div class="customizer-grid reveal-up">
+                <!-- Live Preview -->
+                <div class="cake-preview glass-card">
+                    <div class="cake-preview-header">
+                        <span class="cake-preview-badge">Live Preview</span>
+                        <h3>Your Dream Cake</h3>
+                    </div>
+                    <div class="cake-stage">
+                        <div class="cake-glow"></div>
+                        <div class="cake-visual" id="cakeVisual">
+                            <div class="cake-topping" id="cakeTopping"></div>
+                            <div class="cake-layer cake-layer-top" id="cakeLayerTop"></div>
+                            <div class="cake-frosting cake-frosting-mid" id="cakeFrostingMid"></div>
+                            <div class="cake-layer cake-layer-mid" id="cakeLayerMid"></div>
+                            <div class="cake-frosting cake-frosting-bot" id="cakeFrostingBot"></div>
+                            <div class="cake-layer cake-layer-bot" id="cakeLayerBot"></div>
+                            <div class="cake-plate"></div>
+                        </div>
+                    </div>
+                    <div class="cake-summary" id="cakeSummary">
+                        <p>Select your options to build your dream cake!</p>
+                    </div>
+                    <div class="cake-total-inline">
+                        <span>Estimated Total</span>
+                        <span class="total-price" id="totalPrice">₱800</span>
+                    </div>
+                    <a href="https://www.facebook.com/gina.yabao" target="_blank"
+                        class="btn btn-primary btn-full ripple">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-right:8px">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                        Order via Facebook
+                    </a>
+                </div>
+
+                <!-- Options -->
+                <div class="cake-options">
+                    <div class="option-group glass-card">
+                        <div class="option-header"><span class="option-step">01</span>
+                            <h4>Cake Size</h4>
+                        </div>
+                        <div class="option-buttons" id="sizeOptions">
+                            <button class="option-btn active" data-value="6" data-price="800"><span
+                                    class="opt-emoji">🎂</span><span class="opt-label">6″</span><span
+                                    class="opt-detail">4-6 servings</span></button>
+                            <button class="option-btn" data-value="8" data-price="1200"><span
+                                    class="opt-emoji">🎂</span><span class="opt-label">8″</span><span
+                                    class="opt-detail">8-12 servings</span></button>
+                            <button class="option-btn" data-value="10" data-price="1600"><span
+                                    class="opt-emoji">🎂</span><span class="opt-label">10″</span><span
+                                    class="opt-detail">16-20 servings</span></button>
+                        </div>
+                    </div>
+                    <div class="option-group glass-card">
+                        <div class="option-header"><span class="option-step">02</span>
+                            <h4>Cake Flavor</h4>
+                        </div>
+                        <div class="option-buttons" id="flavorOptions">
+                            <button class="option-btn active" data-value="chocolate" data-color="#5C3317"><span
+                                    class="color-dot" style="background:#5C3317"></span>Chocolate</button>
+                            <button class="option-btn" data-value="vanilla" data-color="#F5E6C8"><span class="color-dot"
+                                    style="background:#F5E6C8"></span>Vanilla</button>
+                            <button class="option-btn" data-value="redvelvet" data-color="#8B2252"><span
+                                    class="color-dot" style="background:#8B2252"></span>Red Velvet</button>
+                            <button class="option-btn" data-value="ube" data-color="#7B4EA3"><span class="color-dot"
+                                    style="background:#7B4EA3"></span>Ube</button>
+                            <button class="option-btn" data-value="strawberry" data-color="#E8A0BF"><span
+                                    class="color-dot" style="background:#E8A0BF"></span>Strawberry</button>
+                        </div>
+                    </div>
+                    <div class="option-group glass-card">
+                        <div class="option-header"><span class="option-step">03</span>
+                            <h4>Frosting</h4>
+                        </div>
+                        <div class="option-buttons" id="frostingOptions">
+                            <button class="option-btn active" data-value="buttercream" data-color="#FFF8DC"><span
+                                    class="color-dot" style="background:#FFF8DC"></span>Buttercream</button>
+                            <button class="option-btn" data-value="ganache" data-color="#3B2314"><span class="color-dot"
+                                    style="background:#3B2314"></span>Ganache</button>
+                            <button class="option-btn" data-value="cream-cheese" data-color="#FFFEF0"><span
+                                    class="color-dot" style="background:#FFFEF0"></span>Cream Cheese</button>
+                            <button class="option-btn" data-value="fondant" data-color="#FFFFFF"><span class="color-dot"
+                                    style="background:#FFFFFF"></span>Fondant</button>
+                        </div>
+                    </div>
+                    <div class="option-group glass-card">
+                        <div class="option-header"><span class="option-step">04</span>
+                            <h4>Toppings</h4>
+                        </div>
+                        <div class="option-buttons topping-buttons" id="toppingOptions">
+                            <button class="option-btn" data-value="sprinkles">🌈 Sprinkles</button>
+                            <button class="option-btn" data-value="berries">🍓 Fresh Berries</button>
+                            <button class="option-btn" data-value="flowers">🌸 Edible Flowers</button>
+                            <button class="option-btn" data-value="gold">✨ Gold Leaf</button>
+                            <button class="option-btn" data-value="drip">🍫 Drip Effect</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SERVICES ═══════════════════ -->
+    <section class="section services" id="services">
+        <div class="services-parallax"></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <span class="section-label reveal-up center">What We Do</span>
+            <h2 class="section-title reveal-up center">Our Services</h2>
+            <div class="elegant-divider center-div reveal-up"><span></span><svg viewBox="0 0 24 24" width="18"
+                    height="18">
+                    <path d="M12 2L9 9H2l6 4.5L5.5 22 12 17l6.5 5L16 13.5 22 9h-7z" fill="currentColor" />
+                </svg><span></span></div>
+            <div class="services-grid">
+                <div class="service-card glass-card reveal-left">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="var(--gold)" stroke-width="2" />
+                            <path d="M20 40 L32 20 L44 40 Z" fill="none" stroke="var(--gold-light)" stroke-width="2" />
+                            <circle cx="32" cy="16" r="3" fill="var(--gold)" />
+                            <path d="M26 36 h12" stroke="var(--gold)" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Customizable Cakes</h3>
+                    <p>Design your perfect cake! Choose your size, flavor, frosting, and toppings. From elegant wedding
+                        cakes to fun birthday creations — we bring your vision to life.</p>
+                    <ul class="service-list">
+                        <li>Wedding & Event Cakes</li>
+                        <li>Birthday Cakes</li>
+                        <li>Custom Theme Cakes</li>
+                        <li>Number & Letter Cakes</li>
+                    </ul>
+                    <a href="#customizer" class="btn btn-outline-gold ripple">Customize Now →</a>
+                </div>
+                <div class="service-card glass-card reveal-right">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="var(--gold)" stroke-width="2" />
+                            <ellipse cx="32" cy="36" rx="16" ry="8" fill="none" stroke="var(--gold-light)"
+                                stroke-width="2" />
+                            <path d="M22 30 Q27 22 32 26 Q37 22 42 30" fill="none" stroke="var(--gold)"
+                                stroke-width="2" />
+                            <line x1="32" y1="26" x2="32" y2="18" stroke="var(--gold)" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Pastries & Treats</h3>
+                    <p>Indulge in our freshly baked pastries crafted daily with premium ingredients. From buttery
+                        croissants to delicate éclairs — each piece is a small work of art.</p>
+                    <ul class="service-list">
+                        <li>French Pastries & Croissants</li>
+                        <li>Cupcakes & Muffins</li>
+                        <li>Cookies & Brownies</li>
+                        <li>Bread & Ensaymada</li>
+                    </ul>
+                    <a href="#menu" class="btn btn-outline-gold ripple">View Menu →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand reveal-up">
+                    <a href="#hero" class="nav-logo footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="28" y="32" width="4" height="22" rx="2" fill="url(#gold-grad3)" />
+                            <path d="M30 32 C15 28, 10 18, 18 8 C22 3, 28 2, 30 6" stroke="url(#gold-grad3)"
+                                stroke-width="2" fill="none" />
+                            <path d="M30 32 C20 26, 18 16, 24 8 C27 4, 30 4, 30 8" stroke="url(#gold-grad3)"
+                                stroke-width="2" fill="none" />
+                            <path d="M30 32 C40 26, 42 16, 36 8 C33 4, 30 4, 30 8" stroke="url(#gold-grad3)"
+                                stroke-width="2" fill="none" />
+                            <path d="M30 32 C45 28, 50 18, 42 8 C38 3, 32 2, 30 6" stroke="url(#gold-grad3)"
+                                stroke-width="2" fill="none" />
+                            <path d="M30 32 C25 24, 24 14, 30 6" stroke="url(#gold-grad3)" stroke-width="2"
+                                fill="none" />
+                            <path d="M30 32 C35 24, 36 14, 30 6" stroke="url(#gold-grad3)" stroke-width="2"
+                                fill="none" />
+                            <circle cx="30" cy="5" r="2" fill="#D4A44A" />
+                            <defs>
+                                <linearGradient id="gold-grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#D4A44A" />
+                                    <stop offset="50%" stop-color="#F5D78E" />
+                                    <stop offset="100%" stop-color="#C4963C" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="logo-text"><span class="logo-name">Golden Whisk</span><span
+                                class="logo-tagline">Baked with Passion, Shared with Love</span></div>
+                    </a>
+                    <p class="footer-about">Crafting artisan cakes and pastries with premium ingredients and a whole lot
+                        of love. Every creation is a celebration.</p>
+                </div>
+                <div class="footer-links-col reveal-up" data-delay="100">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#customizer">Custom Cakes</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col reveal-up" data-delay="200">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/gina.yabao" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.instagram.com/gina_yabao21/" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Golden Whisk. All rights reserved. Baked with Passion, Shared with Love.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
